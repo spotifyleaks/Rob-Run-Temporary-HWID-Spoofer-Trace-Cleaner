@@ -2,8 +2,8 @@
 
 # Spoofer
 
-**STATUS:** WORKING (SEMI-WORKING FOR SOME PEOPLE, NOT OTHERS)  
-**UPDATES:** New update out to make it work more universally. (2026-12-27)
+**STATUS:** WORKING  
+**UPDATES:** (2026-12-28)
 
 ## Before You Start (First Time Only)
 1. Create a Windows System Restore Point (`Win + R` -> `rstrui`).
